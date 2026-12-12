@@ -1,6 +1,6 @@
 # Elmer Urbina Meneses
 
-**Full Stack Developer · Founder of HatoMaster · Cofounder of [CodeTree](https://codetreecompany.com)**
+**Full Stack Developer · Cofounder of HatoMaster · Cofounder of [CodeTree](https://codetreecompany.com)**
 
 I build software that solves real business problems, from understanding the requirements to running it in production. I work across backend, frontend, mobile and infrastructure, and I lead the teams that deliver it.
 
