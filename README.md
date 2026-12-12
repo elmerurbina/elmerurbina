@@ -21,11 +21,11 @@ I care about what happens after launch too: security, server costs, and code tha
 
 | Project | The problem it solves | My role |
 |---|---|---|
-| **[HatoMaster](https://hatomaster.online)** | Lets livestock farms manage their herd, health records, production and finances, even without an internet connection. Launching January 2027. | Founder, project leader of a team of 7, backend developer |
+| **[HatoMaster](https://hatomaster.online)** | Lets livestock farms manage their herd, health records, production and finances, even without an internet connection. Launching January 2027. | Cofounder, project leader of a team of 7, system design, backend developer |
 | **[CodeTree](https://codetreecompany.com)** | Builds custom software, web and mobile apps for businesses. | Cofounder, full stack developer |
 | **Negocio+** | Brings inventory, sales, orders and daily operations into one desktop ERP for commercial businesses. | Software developer |
 | **Karinov** | Connects businesses and customers through a simple appointment booking app. In development. | Technical lead |
-| **[La Cosecha](https://comunidadlacosecha.com)** | Gives a church community a fast, modern website. | Web developer |
+
 
 See the case studies in [my portfolio](https://elmer-ai.vercel.app/).
 
