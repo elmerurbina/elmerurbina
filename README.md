@@ -29,6 +29,8 @@ I care about what happens after launch too: security, server costs, and code tha
 
 See the case studies in [my portfolio](https://elmer-ai.vercel.app/).
 
+<a href="https://lounge.ai/@elmerurbina"><img src="https://lounge.ai/api/badge/elmerurbina" alt="Elmer Urbina on AI Lounge" height="28"></a>
+
 ## Tech stack
 
 - **Backend:** Python, Django, Django REST Framework, PostgreSQL, Redis, Celery, Rust
